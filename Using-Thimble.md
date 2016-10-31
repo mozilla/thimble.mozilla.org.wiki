@@ -73,7 +73,7 @@ You can easily collapse and expand sections of code for easier reading. Just cli
 
 ## Inline Docs
 
-You can get HTML and CSS documentation by using `CTRL+K` or `CMD+K` (OS X) while your cursor is on top of an element or property:
+You can get HTML and CSS documentation by using `Alt+K` or `⌥+K` (OS X) while your cursor is on top of an element or property:
 
 ![Inline Docs](https://raw.githubusercontent.com/wiki/mozilla/thimble.webmaker.org/inline-docs.gif)
 
