@@ -1,7 +1,7 @@
 Uses
 -----
 
-You can also setup Thimble and it's needed components outside Vagrant and Virtualbox. This might be needed if you want to:
+You can also setup Thimble and its needed components outside Vagrant and Virtualbox. This might be needed if you want to:
 - Host your own instance of Thimble
 - Cannot run virtualization software on your computer
 
