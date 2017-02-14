@@ -1,4 +1,4 @@
-Are you stuck on the green loading screen? Here are a few things you can try. Try to load your project after each step you complete.
+Are you stuck on the green loading screen? Here are a few things you can try. Try to load your project after each step you try:
 
 * Disable **Private Browsing Mode**. Thimble relies on your browser's ``localStorage``, which is disabled when you are browsing in this mode.
 * [Clear your browser's cache](https://github.com/mozilla/thimble.mozilla.org/wiki/Clearing-your-cache)
