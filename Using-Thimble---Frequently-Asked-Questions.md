@@ -1,5 +1,3 @@
-# Using Thimble
-
 **Table of Contents**
 
 * [What is Thimble](#what-is-thimble)
