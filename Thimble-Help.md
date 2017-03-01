@@ -1,7 +1,7 @@
 # Using Thimble
 
+**Table of Contents**
 
-**Table of Contents
 * [What is Thimble](#what-is-thimble)
 * [How do I create an account?](#how-do-i-create-an-account)
 * [#How do I create a project?](#how-do-i-create-a-project)
