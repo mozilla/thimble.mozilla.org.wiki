@@ -1,4 +1,6 @@
 # Using Thimble
+
+[What is Thimble](#what-is-thimble)
 ## What is Thimble?
 
 <a id="what">Thimble is a code editor for HTML, JavaScript, and CSS, and is designed to help people 
