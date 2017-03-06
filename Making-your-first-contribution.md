@@ -11,14 +11,14 @@ Thimble it made up of two parts, each with a separate repository. The Thimble re
 * [Thimble](https://github.com/mozilla/thimble.mozilla.org/)
 * [Brackets](https://github.com/mozilla/brackets/)
 
-## Find a good first bug
+## Find a good first issue
 
 Now that you've got your environment up and running, look through the issues in each repo to find a good starter issue. We've used the **Good First Bug** label to indicate which issues are a good place to start. Have a look...
 
 * [Thimble - Good First Bugs](https://github.com/mozilla/thimble.mozilla.org/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+bug%22)
 * [Brackets - Good First Bugs](https://github.com/mozilla/brackets/issues?q=is%3Aopen+is%3Aissue+label%3A%22Good+First+Bug%22)
 
-#### Claim an issue for yourself
+## Claim the issue for yourself
 
 Once you've found a bug that you are interested in working on...
 
@@ -29,13 +29,13 @@ Once you've found a bug that you are interested in working on...
 * If someone has claimed an issue but it seems like they've stopped working on it, leave a comment asking them if it's okay to take over the work
 * If you decide to stop working on the issue you took, let us know in the issue
 
-## Working on your issue
+## Work on your issue
 
 When you begin working to solve the issue in your local environment, do the work in a new branch that references the issue number or problem that you are solving.
 
 * For example ``remix-button-not-showing``
 
-##Check your indentation
+## Check your indentation
 
 Many first-time contributors run into problems when indenting the code, often mixing spaces and tabs. Our general convention to use spaces. A good guideline is to follow the conventions of the code that you are editing.
 
@@ -45,7 +45,7 @@ Many first-time contributors run into problems when indenting the code, often mi
 
 Also make sure the last line of the files you are working on ends with a **line-break**.
 
-## Getting help
+## Get help
 
 You'll probably need when working on your issue, and there are a few ways to do that. You can...
 
@@ -53,7 +53,7 @@ You'll probably need when working on your issue, and there are a few ways to do 
 * Join [Mozilla Foundation Chat](https://chat.mozillafoundation.org/)
   * Once you create an account go to the [Thimble Channel](https://chat.mozillafoundation.org/mozilla/channels/thimble)
 
-## Submitting a Pull Request
+## Submit a Pull Request
 
 Once you've got a solution to the issue in your local environment, you'll want to make a Pull Request so that we can merge your changes. Here are some guidelines...
 
