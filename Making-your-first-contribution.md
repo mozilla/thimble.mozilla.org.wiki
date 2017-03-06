@@ -68,11 +68,12 @@ Once you've got a solution (or a good start) to the issue in your local environm
 
 At the bottom of the  **Conversation** tab of the Pull Request page, there is a box that describes three different aspects of your Pull Request
 
-* Requested Changes
+* **Requested Changes**
   * This will indicate if other members of the team have requested any changes to the code you've made.
-* Travis Tests
+* **Travis Tests**
   * Travis is an automated system that checks your code to make sure it's valid.
-* Merge conflicts
+  * If there are errors, click on the ``Details`` link and scroll through the Travis output to find the problem.
+* **Merge conflicts**
   * Sometimes, if enough time has passed since you first created your branch, changes to the ``master`` branch may require you to rebase your branch to the latest master.
 
 If any of the three above require you to make changes you **do not** need to make a new Pull Request. Simply make the changes in your local branch and then push the changes up to your remote repository. Your new changes will automatically be reflected in your Pull Request.
