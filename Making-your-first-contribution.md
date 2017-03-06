@@ -1,8 +1,4 @@
-So, you'd like to contribute to Thimble - that's great. Here are a few steps to get you started.
-
-1. Familiarize yourself with the Repos
-
-
+So, you'd like to contribute to Thimble - that's great, we're excited to have you. Read through this quick guide for some basic tips. They will help your first contribution go more smoothly.
 
 ## Get to know both repositories
 
@@ -55,7 +51,7 @@ You'll probably need when working on your issue, and there are a few ways to do 
 
 ## Submit a Pull Request
 
-Once you've got a solution to the issue in your local environment, you'll want to make a Pull Request so that we can merge your changes. Here are some guidelines...
+Once you've got a solution (or a good start) to the issue in your local environment, you'll want to make a Pull Request so that we can look at your code and eventually merge it in. Here are some guidelines...
 
 * Give the Pull Request a descriptive title
   * Good - ``Fixing Remix Button Not Showing - Issue 1332``
@@ -66,7 +62,18 @@ Once you've got a solution to the issue in your local environment, you'll want t
 * Include a ``Fixes #1332`` message in the  Pull Request description
   * When the Pull Request is merged, this automatically closes the associated issue
 * Review the **Files Changed** tab in the Pull Request viewer to make sure only the changes you intended have made it in to the Pull Request
+* Ping someone in a comment and ask for a Review
 
+## Check if your Pull Request is good to go
 
+At the bottom of the  **Conversation** tab of the Pull Request page, there is a box that describes three different aspects of your Pull Request
 
+* Requested Changes
+  * This will indicate if other members of the team have requested any changes to the code you've made.
+* Travis Tests
+  * Travis is an automated system that checks your code to make sure it's valid.
+* Merge conflicts
+  * Sometimes, if enough time has passed since you first created your branch, changes to the ``master`` branch may require you to rebase your branch to the latest master.
+
+If any of the three above require you to make changes you **do not** need to make a new Pull Request. Simply make the changes in your local branch and then push the changes up to your remote repository. Your new changes will automatically be reflected in your Pull Request.
  
