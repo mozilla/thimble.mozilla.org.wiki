@@ -4,7 +4,7 @@ So, you'd like to contribute to Thimble - that's great. Here are a few steps to 
 
 
 
-## Get to know the repos
+## Get to know both repositories
 
 Thimble it made up of two parts, each with a separate repository. The Thimble repo has the homepage as well as all of the UI above the actual editor windows. The Brackets repo contains the editor. Go ahead and check them out, the README.md file in each repo contains the instructions on how to get your local development environment up and running.
 
