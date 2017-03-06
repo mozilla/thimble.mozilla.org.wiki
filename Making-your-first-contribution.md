@@ -29,6 +29,8 @@ Once you've found a bug that you are interested in working on...
 
 When you begin working to solve the issue in your local environment, do the work in a new branch that references the issue number or problem that you are solving.
 
+* Before you begin, make sure you can reproduce the problem in the issue (if it's a bug) or that you understand the requirements (if it's a new feature).
+  * Ask lots of questions in the issue if you're unsure
 * For example ``remix-button-not-showing``
 
 ## Check your indentation
