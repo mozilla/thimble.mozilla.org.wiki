@@ -1,8 +1,12 @@
-So, you'd like to contribute to Thimble - that's great, we're excited to have you. Read through this quick guide for some basic tips. They will help your first contribution go more smoothly.
+So, you'd like to contribute to Thimble - that's great, we're excited to have you! Thimble is developed by people from all over the world, some just learning to program and others with lots of experience. It's fun and a great way to learn about and advance the open web.
+
+Read through this quick guide for some basic tips. They will help your first contribution go more smoothly.  You can also read [this blog post](http://blog.humphd.org/fixing-a-bug-in-mozilla-thimble/) for a walkthrough of fixing a bug.
 
 ## Get to know both repositories
 
-Thimble it made up of two parts, each with a separate repository. The Thimble repo has the homepage as well as all of the UI above the actual editor windows. The Brackets repo contains the editor. Go ahead and check them out, the README.md file in each repo contains the instructions on how to get your local development environment up and running.
+Thimble it made up of two parts, each with a separate repository. The [Thimble](https://github.com/mozilla/thimble.mozilla.org/) repo has the homepage as well as all of the UI above the actual editor windows. The [Brackets](https://github.com/mozilla/brackets/) repo (aka, 'Bramble' or 'BRAckets in thiMBLE') contains the editor.  We separate the two apps for security reasons, since our Brackets editor allows users to write and then execute random JavaScript.  By hosting these from different origins, we isolate them and keep everything secure.  It makes development a bit harder, but keeps our users safe.
+
+Go ahead and check them out, the README.md file in each repo contains the instructions on how to get your local development environment up and running.
 
 * [Thimble](https://github.com/mozilla/thimble.mozilla.org/)
 * [Brackets](https://github.com/mozilla/brackets/)
@@ -18,14 +22,12 @@ Now that you've got your environment up and running, look through the issues in 
 
 Once you've found a bug that you are interested in working on...
 
-* Make sure that nobody else is already working on it
-  * Look through the comment history in the issue to see if someone might have already claimed it.
-  * If someone has claimed an issue but it seems like they've stopped working on it, leave a comment asking them if it's okay to take over
 * Leave a comment indicating that you want to work on the issue
   * We'll assign you and add a **Assigned to Contributor** label
   * This lets everyone know the issue is being worked on and someone won't take it on at the same time
 * Take one issue at a time
-* If you decide to stop working on the issue you took, leave a comment in the issue indicating that
+* If someone has claimed an issue but it seems like they've stopped working on it, leave a comment asking them if it's okay to take over the work
+* If you decide to stop working on the issue you took, let us know in the issue
 
 ## Work on your issue
 
