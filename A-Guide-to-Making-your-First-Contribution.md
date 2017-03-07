@@ -22,6 +22,7 @@ Now that you've got your environment up and running, look through the issues in 
 
 Once you've found a bug that you are interested in working on...
 
+* Scan over the issue comments and check the **Assignees** section on the right-hand side to make sure someone isn't already working on the issue
 * Leave a comment indicating that you want to work on the issue
   * We'll assign you and add a **Assigned to Contributor** label
   * This lets everyone know the issue is being worked on and someone won't take it on at the same time
@@ -35,7 +36,9 @@ When you begin working to solve the issue in your local environment, do the work
 
 * Before you begin, make sure you can reproduce the problem in the issue (if it's a bug) or that you understand the requirements (if it's a new feature).
   * Ask lots of questions in the issue if you're unsure
-* For example ``remix-button-not-showing``
+* Create a new branch for your work based on the latest version of the ``master`` branch
+  * Give your branch a descriptive name like ``remix-button-not-showing``
+* If your work is taking more than a few days, drop a comment in the original issue to let everyone know your progress
 
 ## Check your indentation
 
