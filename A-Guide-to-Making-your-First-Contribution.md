@@ -62,6 +62,7 @@ You'll probably need when working on your issue, and there are a few ways to do 
 
 Once you've got a solution (or a good start) to the issue in your local environment, you'll want to make a Pull Request so that we can look at your code and eventually merge it in. Here are some guidelines...
 
+* Make the Pull Request against the ``master`` branch
 * Give the Pull Request a descriptive title
   * Good - ``Fixing Remix Button Not Showing - Issue 1332``
   * Bad - ``Issue 1332``
