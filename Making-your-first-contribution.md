@@ -18,12 +18,14 @@ Now that you've got your environment up and running, look through the issues in 
 
 Once you've found a bug that you are interested in working on...
 
+* Make sure that nobody else is already working on it
+  * Look through the comment history in the issue to see if someone might have already claimed it.
+  * If someone has claimed an issue but it seems like they've stopped working on it, leave a comment asking them if it's okay to take over
 * Leave a comment indicating that you want to work on the issue
   * We'll assign you and add a **Assigned to Contributor** label
   * This lets everyone know the issue is being worked on and someone won't take it on at the same time
 * Take one issue at a time
-* If someone has claimed an issue but it seems like they've stopped working on it, leave a comment asking them if it's okay to take over the work
-* If you decide to stop working on the issue you took, let us know in the issue
+* If you decide to stop working on the issue you took, leave a comment in the issue indicating that
 
 ## Work on your issue
 
