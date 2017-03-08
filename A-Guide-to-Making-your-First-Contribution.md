@@ -48,6 +48,11 @@ Many first-time contributors run into problems when indenting the code, often mi
 * There is a setting like **Show Invisible Characters**. Turn it on and you'll be able to see the difference between tab and space characters.
 * You can pick the type of ``tab`` you want to use: choose ``Spaces``
 
+**Here's the difference between tabs and spaces**
+
+<img src="http://imgur.com/a/3pBR4" />
+
+
 Also make sure the last line of the files you are working on ends with a **line-break**.
 
 ## Get help
