@@ -50,7 +50,7 @@ Many first-time contributors run into problems when indenting the code, often mi
 
 **Here's the difference between tabs and spaces**
 
-<img src="http://i.imgur.com/YOUchxh.png" />
+<img width="362" src="http://i.imgur.com/YOUchxh.png" />
 
 
 Also make sure the last line of the files you are working on ends with a **line-break**.
