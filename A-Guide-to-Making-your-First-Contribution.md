@@ -40,7 +40,7 @@ When you begin working to solve the issue in your local environment, do the work
   * Give your branch a descriptive name like ``remix-button-not-showing``
 * If your work is taking more than a few days, drop a comment in the original issue to let everyone know your progress
 
-## Check your indentation
+## Keep "tabs" on your indentation :drum: 
 
 Many first-time contributors run into problems when indenting the code, often mixing spaces and tabs. Our general convention to use spaces. A good guideline is to follow the conventions of the code that you are editing.
 
