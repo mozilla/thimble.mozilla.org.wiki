@@ -1,6 +1,6 @@
 To clear your cache, follow the instructions for your browser.
 
-##Firefox
+## Firefox
 
 * Go to **Preferences**
 * In the left-hand menu, click **Privacy**
@@ -8,7 +8,7 @@ To clear your cache, follow the instructions for your browser.
 * On the pop-up, check only the **Cache** on the list of items
 * Click **Clear Now**
 
-##Chrome
+## Chrome
 
 * Open the **History** menu
 * Click **Show full history** at the bottom
