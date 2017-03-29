@@ -21,7 +21,6 @@
 * [How do I upload an image?](#how-do-i-upload-an-image)
 * [How do I take a selfie?](#how-do-i-take-a-selfie)
 * [How do I use the color picker?](#how-do-i-use-the-color-picker)
-* [How can I make my files easier to read?](#how-can-i-make-my-files-easier-to-read)
 * [How do I use the inline editor?](#how-do-i-use-the-inline-editor)
 * [Can I change the color of the Thimble editor?](#can-i-change-the-color-of-the-thimble-editor)
 * [Can I turn off javascript?](#can-i-turn-off-javascript)
@@ -189,12 +188,6 @@ There are two ways to use it:
 This allows you to easily see what colors are used in any image. Drag an image into your file tree, and click on it. Thimble will automatically pull out many of the prominent colors used in the image and show you their hexadecimal codes.
 
 ![Colour Palette](https://cloud.githubusercontent.com/assets/8389648/11519073/d104404c-984b-11e5-90f8-91732074b8b3.png)
-
-## How can I make my files easier to read?
-
-Thimble uses a tool called code collapsing. This allows you to collapse and expand sections of code for easier reading. You can collapse code from an opening tag to a closing tag. Just click on the arrows next to the line numbers.
-
-![Code Folding](http://g.recordit.co/rjzeFUpygp.gif)
 
 ## How do I use the inline editor?
 
