@@ -65,12 +65,6 @@ Use the toggle in the settings menu to prevent JavaScript from running in your p
 
 ![Settings](https://cloud.githubusercontent.com/assets/8389648/11519076/d3bb2b16-984b-11e5-85af-0d37c05f2dda.png)
 
-## Code Folding
-
-You can easily collapse and expand sections of code for easier reading. Just click on the arrows next to the line numbers.
-
-![Code Folding](http://g.recordit.co/rjzeFUpygp.gif)
-
 ## Inline Docs
 
 You can get HTML and CSS documentation by using `Alt+K` or `⌥+K` (OS X) while your cursor is on top of an element or property:
