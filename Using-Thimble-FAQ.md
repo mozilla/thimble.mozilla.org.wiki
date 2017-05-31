@@ -5,7 +5,7 @@
 * [How do I create a project?](#how-do-i-create-a-project)
 * [How do I save a project?](#how-do-i-save-a-project)
 * [How do I publish a project?](#how-do-i-publish-a-project)
-* [Why do I need an index.html file?](#how-do-i-publish-a-project)
+* [Why do I need an index.html file?](#why-do-i-need-an-indexhtml-file-when-publishing-my-project)
 * [How do I remix a project?](#how-do-i-remix-a-project)
 * [How do I add a new file to a project?](#how-do-i-add-a-new-file-to-a-project)
 * [How do I upload a project?](#how-do-i-upload-a-project)
@@ -60,9 +60,11 @@ at the top of the editor (click the pen icon to edit), and if you want to add a 
 within the **Publish** dialog. Once a project is published, you will be given a link that takes you to the hosted
 version.
 
-## Why do I need an ``index.html`` file when publishing my project?
+## Why do I need an index.html file when publishing my project?
 
-Test
+When a browser navigates to a URL like ``http://example.com``, it's actually trying to load ````http://example.com/index.html``. If there is no ``index.html`` file, the browser doesn't know what to do and shows a "404, Page not Found" error. That is why if you want your project to load correctly in the browser, you'll need to add an ``index.html`` file. To add and ``index.html`` file, press the Green file icon above the list of files in your project, or right-click the file view and select **New File**.
+
+You can also rename an existing ``.html`` file by right-clicking.
 
 ## How do I remix a project?
 
