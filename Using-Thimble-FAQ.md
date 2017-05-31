@@ -5,6 +5,7 @@
 * [How do I create a project?](#how-do-i-create-a-project)
 * [How do I save a project?](#how-do-i-save-a-project)
 * [How do I publish a project?](#how-do-i-publish-a-project)
+* [Why do I need an index.html file?](#how-do-i-publish-a-project)
 * [How do I remix a project?](#how-do-i-remix-a-project)
 * [How do I add a new file to a project?](#how-do-i-add-a-new-file-to-a-project)
 * [How do I upload a project?](#how-do-i-upload-a-project)
@@ -58,6 +59,10 @@ When you're happy with your work, you can click the **Publish** button.  You can
 at the top of the editor (click the pen icon to edit), and if you want to add a description, you can do that
 within the **Publish** dialog. Once a project is published, you will be given a link that takes you to the hosted
 version.
+
+## Why do I need an ``index.html`` file when publishing my project?
+
+Test
 
 ## How do I remix a project?
 
