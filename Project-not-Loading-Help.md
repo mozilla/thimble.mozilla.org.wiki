@@ -5,7 +5,7 @@ First, determine what kind of error screen are you seeing, and follow the approp
 * A Green error screen with a **Try Again** button - [Try these steps](#green-loading-screen)
 * A Black error screen with a **Reload Now** button - [Try these steps](#black-error-screen)
 
-If the steps on this page aren't helping, please [contact us](#contact-us).
+If the steps on this page aren't helping, please [contact us](#still-stuck-let-us-know).
 
 ***
 
@@ -28,7 +28,7 @@ This error means that the editor was unable to load.
 
 If that doesn't work, please contact us.
 
-## Still stuck?
+## Still stuck? Let us know
 
 If none of the steps above worked, please email us at [thimble@mozillafoundation.org](mailto:thimble@mozillafoundation.org). Let us know some details like...
 
