@@ -24,7 +24,7 @@ This error means that the editor was unable to load.
 
 If that doesn't work, please contact us.
 
-### Still stuck?
+## Still stuck?
 
 If none of the steps above worked, please email us at [thimble@mozillafoundation.org](mailto:thimble@mozillafoundation.org). Let us know some details like...
 
@@ -34,4 +34,3 @@ If none of the steps above worked, please email us at [thimble@mozillafoundation
 * A screenshot of any console errors happening in the browser
   * [How to check the browser console for errors](https://github.com/mozilla/thimble.mozilla.org/wiki/Checking-the-browser-console-for-errors)
 
-## Black Error Screen
