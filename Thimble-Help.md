@@ -1,6 +1,4 @@
-Here are some helpful links.
-
-### Index
+## What's happening?
 
 * [My project is not loading](https://github.com/mozilla/thimble.mozilla.org/wiki/Project-not-Loading-Help)
 * [My project is missing](asdf)
