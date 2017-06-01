@@ -30,11 +30,13 @@ If that doesn't work, please contact us.
 
 ## Still stuck? Let us know
 
-If none of the steps above worked, please email us at [thimble@mozillafoundation.org](mailto:thimble@mozillafoundation.org). Let us know some details like...
+If none of the steps above worked, please let us know!
 
-* What your username is
-* What the URL is in the browser for your project
-* What browser and operating system you have
-* A screenshot of any console errors happening in the browser
-  * [How to check the browser console for errors](https://github.com/mozilla/thimble.mozilla.org/wiki/Checking-the-browser-console-for-errors)
+* Email us at [thimble@mozillafoundation.org](mailto:thimble@mozillafoundation.org)
+* Provide as many details as you can
+  * What your username is
+  * What the URL is in the browser for your project
+  * What browser and operating system you have
+  * A screenshot of any console errors happening in the browser
+    * [How to check the browser console for errors](https://github.com/mozilla/thimble.mozilla.org/wiki/Checking-the-browser-console-for-errors)
 
