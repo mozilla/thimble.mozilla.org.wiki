@@ -21,7 +21,13 @@ The most common reason for this is that your project does not have an ``index.ht
 
 ### Trouble Signing In
 
-If you have forgotten your password, you can create a new one. To do so, c
+If you have forgotten your password, you can create a new one. To do so, go to the Sign In page and then click **Forgot your password?** link. You'll be asked for your account username or email. Use whichever one you remember, and you'll receive an email with instructions on how to reset your password.
+
+**Not getting the email?** 
+If you're not seeing the email, check your Spam folder, it often gets caught there.
+
+**Forgot which email you used?**
+If you don't remember which email is associated with your Thimble account, please contact us and we'll help you resolve it. We may ask some questions to help identify you, like the title of some of your projects, for example.
 
 ### Contact Us
 
