@@ -25,8 +25,9 @@ If you are having trouble signing in...
 
 ### Contact Us
 
-Here are some ways to contact us
+If you are still stuck after trying some of the solutions above, please don't hesitate to reach out and let us know...
 
 * Email us at [thimble@mozillafoundation.org](mailto:thimble@mozillafoundation.org)
+  * This is your best bet to get a timely response
 * Mozilla twitter [@mozilla](https://twitter.com/mozilla)
 
