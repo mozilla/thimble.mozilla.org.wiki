@@ -1,9 +1,9 @@
 First, what kind of error are you seeing...
 
 * A Green error screen with a **Try Again** button
-  * Go here
+  * [Try these steps](#green-loading-screen)
 * A Black error screen with a **Reload Now** button
-  * Go here
+  * [Follow these steps](#black-error-screen)
 
 ## Green Loading Screen
 Are you stuck on the green loading screen? Here are a few things you can try...
@@ -15,7 +15,7 @@ Are you stuck on the green loading screen? Here are a few things you can try...
 
 If that doesn't work, please contact us.
 
-## Black Loading Screen
+## Black Error Screen
 This error means that the editor was unable to load.
 
 * First, are you using Private Browsing when using Thimble?
