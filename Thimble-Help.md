@@ -10,7 +10,7 @@
 
 ### My project is missing
 
-Unfortunately, there is nothing we can do.
+If your project is not listed on the **Your Projects** page when you're signed in chances are there is nothing we can do about it. Since Thimble is often used in classroom settings on public computers, is there a chance that someone might have gained access to your account and deleted it?
 
 ### My published project is not working
 
