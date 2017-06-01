@@ -3,7 +3,7 @@
 * [My project is not loading](https://github.com/mozilla/thimble.mozilla.org/wiki/Project-not-Loading-Help)
 * [My project is missing](#my-project-is-missing)
 * [My published project isn't working](#my-published-project-is-not-working)
-* [I'm having trouble signing in]()
+* [I'm having trouble signing in](#trouble-signing-in)
 * [Contact Us](#contact-us)
 
 ***
