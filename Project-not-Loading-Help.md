@@ -14,4 +14,4 @@ If none of the steps above worked, please email us at [thimble@mozillafoundation
 * What the URL is in the browser for your project
 * What browser and operating system you have
 * A screenshot of any console errors happening in the browser...
-  * [How to check the console]()
+  * [How to check the browser console for errors](https://github.com/mozilla/thimble.mozilla.org/wiki/Checking-the-browser-console-for-errors)
