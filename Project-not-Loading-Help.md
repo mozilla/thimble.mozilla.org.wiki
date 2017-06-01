@@ -5,6 +5,8 @@ First, determine what kind of error screen are you seeing, and follow the approp
 * A Green error screen with a **Try Again** button - [Try these steps](#green-loading-screen)
 * A Black error screen with a **Reload Now** button - [Try these steps](#black-error-screen)
 
+If the steps on this page aren't helping, please [contact us](#contact-us).
+
 ***
 
 ## Green Loading Screen
