@@ -3,6 +3,8 @@ First, determine what kind of error screen are you seeing, and follow the approp
 * A Green error screen with a **Try Again** button - [Try these steps](#green-loading-screen)
 * A Black error screen with a **Reload Now** button - [Try these steps](#black-error-screen)
 
+***
+
 ## Green Loading Screen
 Are you stuck on the green loading screen? Here are a few things you can try...
 
