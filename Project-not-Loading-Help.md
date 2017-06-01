@@ -1,6 +1,7 @@
 Are you stuck on the green loading screen? Here are a few things you can try. Try to load your project after each step you try:
 
-* Disable **Private Browsing Mode**. Thimble relies on your browser's ``localStorage``, which is disabled when you are browsing in this mode.
+* First, click the **Try Again** button a few times and see if that helps.
+* Give Thimble a little more time than usual to load, sometimes with a slow network and larger files, it might take longer to download everything. If that doesn't work...
 * [Clear your browser's cache](https://github.com/mozilla/thimble.mozilla.org/wiki/Clearing-your-cache)
 * [Reset your browser's IndexedDB](https://github.com/mozilla/thimble.mozilla.org/wiki/Reset-indexedDB)
 
