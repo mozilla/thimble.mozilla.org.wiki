@@ -1,4 +1,4 @@
-Are you stuck on the green loading screen? Here are a few things you can try. Try to load your project after each step you try:
+Are you stuck on the green loading screen? Here are a few things you can try.
 
 * First, click the **Try Again** button a few times and see if that helps.
 * Give Thimble a little more time than usual to load, sometimes with a slow network and larger files, it might take longer to download everything. If that doesn't work...
