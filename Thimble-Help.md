@@ -21,7 +21,7 @@ The most common reason for this is that your project does not have an ``index.ht
 
 ### Trouble Signing In
 
-If you are having trouble signing in...
+If you have forgotten your password, you can create a new one. To do so, c
 
 ### Contact Us
 
