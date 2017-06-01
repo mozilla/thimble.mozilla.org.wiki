@@ -1,3 +1,5 @@
+These steps are meant to help you in cases where you are trying to open a project in the Thimble editor. It could be a brand new project you are starting, a project that you have just tried to remix, or an existing project that you worked on in the past.
+
 First, determine what kind of error screen are you seeing, and follow the appropriate steps...
 
 * A Green error screen with a **Try Again** button - [Try these steps](#green-loading-screen)
