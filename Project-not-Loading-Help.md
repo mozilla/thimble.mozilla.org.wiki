@@ -33,10 +33,10 @@ If that doesn't work, please contact us.
 If none of the steps above worked, please let us know!
 
 * Email us at [thimble@mozillafoundation.org](mailto:thimble@mozillafoundation.org)
-* Provide as many details as you can
-  * What your username is
-  * What the URL is in the browser for your project
-  * What browser and operating system you have
+* Provide as many details as you can, like...
+  * Your Thimble username
+  * The URL in the browser when you are seeing the error
+  * What browser and operating system you are using
   * A screenshot of any console errors happening in the browser
     * [How to check the browser console for errors](https://github.com/mozilla/thimble.mozilla.org/wiki/Checking-the-browser-console-for-errors)
 
