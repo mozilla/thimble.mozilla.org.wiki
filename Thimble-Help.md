@@ -12,6 +12,11 @@ Here are some helpful links.
 
 Unfortunately, there is nothing we can do.
 
+## Published project is not working
+
+* [Learn more here](https://github.com/mozilla/thimble.mozilla.org/wiki/Thimble-FAQ#why-do-i-need-an-indexhtml-file-when-publishing-my-project
+)
+
 ## Trouble Signing In
 
 If you are having trouble signing in...
