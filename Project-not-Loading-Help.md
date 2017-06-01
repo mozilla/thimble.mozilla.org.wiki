@@ -1,3 +1,11 @@
+First, what kind of error are you seeing...
+
+* A Green error screen with a **Try Again** button
+  * Go here
+* A Black error screen with a **Reload Now** button
+  * Go here
+
+## Green Loading Screen
 Are you stuck on the green loading screen? Here are a few things you can try...
 
 * First, click the **Try Again** button a few times and see if that helps.
@@ -5,6 +13,16 @@ Are you stuck on the green loading screen? Here are a few things you can try...
 * [Clear your browser's cache](https://github.com/mozilla/thimble.mozilla.org/wiki/Clearing-your-cache)
 * [Reset your browser's IndexedDB](https://github.com/mozilla/thimble.mozilla.org/wiki/Reset-indexedDB)
 
+If that doesn't work, please contact us.
+
+## Black Loading Screen
+This error means that the editor was unable to load.
+
+* First, are you using Private Browsing when using Thimble?
+  * Turn it off and reload the page, Thimble needs to store some of your files in the browser storage, which is disabled when you're using Private Browsing.
+* Click the **Reload Now** button a few times and see if that helps.
+
+If that doesn't work, please contact us.
 
 ### Still stuck?
 
@@ -15,3 +33,5 @@ If none of the steps above worked, please email us at [thimble@mozillafoundation
 * What browser and operating system you have
 * A screenshot of any console errors happening in the browser
   * [How to check the browser console for errors](https://github.com/mozilla/thimble.mozilla.org/wiki/Checking-the-browser-console-for-errors)
+
+## Black Error Screen
