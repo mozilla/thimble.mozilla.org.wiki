@@ -1,7 +1,3 @@
-# Using Thimble
-
-## Introduction
-
 Thimble is a code editor for HTML, JavaScript, and CSS, and is designed to help people 
 teach, learn, and create the web *with* the web.  Because it uses a forked version
 of Brackets, much of what you can do is the same as for [using the desktop Brackets editor](https://github.com/adobe/brackets/wiki/How-to-Use-Brackets).  Below are descriptions of some of the less-obvious features.
