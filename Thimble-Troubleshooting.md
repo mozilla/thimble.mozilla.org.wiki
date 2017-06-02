@@ -35,5 +35,12 @@ If you are still stuck after trying some of the solutions above, please don't he
 
 * Email us at [thimble@mozillafoundation.org](mailto:thimble@mozillafoundation.org)
   * This is your best bet to get a timely response
+  * Provide as many details as you can, like...
+    * Your Thimble username
+    * The URL in the browser when you are seeing the error
+    * What browser and operating system you are using
+    * A screenshot of any console errors happening in the browser
+      * [How to check the browser console for errors](https://github.com/mozilla/thimble.mozilla.org/wiki/Checking-the-browser-console-for-errors)
+
 * Mozilla twitter [@mozilla](https://twitter.com/mozilla)
 
