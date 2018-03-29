@@ -46,7 +46,7 @@ There are many ways to create a new project. For new users we recommend selectin
 
 ## How do I create an account?
 
-It is helpful to create an account even before you begin your first project, but you can start a project and create an account at anytime. To create an account click on "Create An Account". You will then be propmted to create a user name, add your email, and choose a password. We will then send you a confirmation email. Confirm your account and you are done. Once you have a webmkaer account your oejects will show up on your dashboard.
+It is helpful to create an account even before you begin your first project, but you can start a project and create an account at anytime. To create an account click on "Create An Account". You will then be prompted to create a user name, add your email, and choose a password. We will then send you a confirmation email. Confirm your account and you are done. Once you have a webmaker account your objects will show up on your dashboard.
 
 ## How do I save a project?
 
@@ -103,23 +103,23 @@ Importing `*.zip` archives is nice because it allows you to bring pre-made conte
 
 ## Who owns my project?
 
-You agree to license all your Webmaker Project Submissions under a Creative Commons Attribution-ShareAlike 3.0 Unported license, or any later version. You represent and warrant that that you have all necessary rights and permissions to license your Webmaker Project Submissions under a CC BY-SA license and that the uses contemplated on the Sites will not infringe the proprietary or intellectual property rights of any third party.
+You agree to license all your Webmaker Project Submissions under a Creative Commons Attribution-ShareAlike 3.0 Unported license, or any later version. You represent and warrant that you have all necessary rights and permissions to license your Webmaker Project Submissions under a CC BY-SA license and that the uses contemplated on the Sites will not infringe the proprietary or intellectual property rights of any third party.
 
 Mozilla does not require a direct license grant from you for Webmaker App Project Submissions and will use the terms of the CC BY-SA license in order to provide you with service.
 
-You grant Mozilla a non-exclusive, worldwide, sublicensable, royalty free license to use your Thimble and X-Ray Goggles (the “Tools”) Submissions in connection with the provision and promotion of the Tools and the Sites. You represent and warrant that that you have all necessary rights and permissions to publish your Tools Submissions on the Sites, and that the uses contemplated in the Tools and on the Sites will not infringe the proprietary or intellectual property rights of any third party.
+You grant Mozilla a non-exclusive, worldwide, sublicensable, royalty-free license to use your Thimble and X-Ray Goggles (the “Tools”) Submissions in connection with the provision and promotion of the Tools and the Sites. You represent and warrant that that you have all necessary rights and permissions to publish your Tools Submissions on the Sites, and that the uses contemplated in the Tools and on the Sites will not infringe the proprietary or intellectual property rights of any third party.
 
-You acknowledge that as a part of the functionality of Tools, some if not all of your Tools Submissions may be re-used by others. Because of this, you hereby grant every user of the Tools a non-exclusive, worldwide, sublicensable, royalty free license to use your Tools Submissions in connection with the functionality available through the Tools.
+You acknowledge that as a part of the functionality of Tools, some if not all of your Tools Submissions may be re-used by others. Because of this, you hereby grant every user of the Tools a non-exclusive, worldwide, sublicensable, royalty-free license to use your Tools Submissions in connection with the functionality available through the Tools.
 
-The Sites may provide you with the ability to create user profiles and other content (“Other Content”), and you hereby grant Mozilla a non-exclusive, worldwide, royalty free license to use your Other Content Submissions in connection with the provision and promotion of the Sites. You represent and warrant that that you have all necessary rights and permissions to publish your Other Content Submissions on the Sites, and that the uses contemplated on the Sites will not infringe the proprietary or intellectual property rights of any third party.
+The Sites may provide you with the ability to create user profiles and other content (“Other Content”), and you hereby grant Mozilla a non-exclusive, worldwide, royalty-free license to use your Other Content Submissions in connection with the provision and promotion of the Sites. You represent and warrant that you have all necessary rights and permissions to publish your Other Content Submissions on the Sites, and that the uses contemplated on the Sites will not infringe the proprietary or intellectual property rights of any third party.
 
 ## How do I navigate Thimble?
 
-Navigating Thimble is easy. On the far left you have yoru file tree. This lists all the files in your project. Then you have the editor window where you will write your code. On the right side of the windo is the preview frame. This allows you to see the changes in yoru project as you make them.
+Navigating Thimble is easy. On the far left you have your file tree. This lists all the files in your project. Then you have the editor window where you will write your code. On the right side of the window is the preview frame. This allows you to see the changes in your project as you make them.
 
 ## Can I Switch the Language in Thimble
 
-Thimble is localised in 28 different languages. It will recognize the default language setting in yoru broswer. If you want to change the language click on the drop dopwn carrot next to your chosen language. Then seklect the language of choice. Please note changing the language only switches the faeatures of Thimble. Any files in the file tree and code in the editor do not change languages.
+Thimble is localised in 28 different languages. It will recognize the default language setting in your browser. If you want to change the language click on the drop down carrot next to your chosen language. Then select the language of choice. Please note changing the language only switches the features of Thimble. Any files in the file tree and code in the editor do not change languages.
 
 ![Switch Language](https://github.com/jgmac1106/jgmac1106.github.io/blob/master/language.gif)
 
@@ -135,12 +135,11 @@ the tutorial is helpful so you can read a complex set of instructions and follow
 
 <a id="preview">## How do I preview my project?</a>
 
-Thimble comes with a comes with an editor view in the left window and a preview on the right side. As you  make a change in your editor it will update in the preview. If you ever need to refresh the preview window there is a button next to the word Preview. 
+Thimble comes with a comes with an editor view in the left window and a preview on the right side. As you make a change in your editor it will update in the preview. If you ever need to refresh the preview window there is a button next to the word Preview. 
 
 ## How do I see what my project would look like on a mobile device?
 
-The inline preview (the window on the right) can be switched from Desktop to Mobile mode, allowing you to see what your page would look
-like at different sizes:
+The inline preview (the window on the right) can be switched from Desktop to Mobile mode, allowing you to see what your page would look like at different sizes:
 
 ![Preview Modes](https://raw.githubusercontent.com/wiki/mozilla/thimble.webmaker.org/preview-modes.gif)
 
@@ -155,7 +154,7 @@ current rule are highlighted:
 
 ## How can I use Thimble to find out how code works?
 
-himble comes with an inpector mode. The Inspector allows you to hover your mouse over a part of the project in your  preview, and see the associated code that was used to make them in the editor.  It is useful for trying to understand how a page works, or
+Thimble comes with an inspector mode. The Inspector allows you to hover your mouse over a part of the project in your preview, and see the associated code that was used to make them in the editor.  It is useful for trying to understand how a page works, or
 where exactly to make changes.  When the Inspector is enabled, move your mouse within the preview to highlight
 elements and code, or click on a specific part of the page to turn off the Inspector and focus just on that code.
 
@@ -169,11 +168,11 @@ Thimble comes with inline documents to help you learn about HTML and CSS. With a
 
 ## How do I add an image to a project?
 
-To add an imahge to a project you use the `img tag`. You will see ~~~~<img src="mypicture.png">~~~~IMG stands for image and src stands for source. You then need to include the address to where your image is foudn on the web. You can right click on any image and then select `copy image url`.
+To add an image to a project you use the `img tag`. You will see ~~~~<img src="mypicture.png">~~~~IMG stands for image and src stands for source. You then need to include the address to where your image is found on the web. You can right-click on any image and then select `copy image url`.
 
 ## How do I upload an image?
 
- You can upload one ore more files, and have them get added to your current project's filesystem.  Drag a file or files to the file tree or editor and drop.  NOTE: the preview area is *not* a drag-and-drop target for uploading files.  You can also use the `Upload Files` dialog box.  Uploaded file size is capped, currently at 3M.
+You can upload one or more files, and have them get added to your current project's filesystem.  Drag a file or files to the file tree or editor and drop.  NOTE: the preview area is *not* a drag-and-drop target for uploading files.  You can also use the `Upload Files` dialog box.  Uploaded file size is capped, currently at 3M.
 
 *TIP: if you need to use a secure (i.e., `https://`) version of a resource (script, image, stylesheet, font, ...) and can't find one, you can drag it into your project and host it from securely as part of your published project.*
 
@@ -186,7 +185,7 @@ There are two ways to use it:
 * from the **Upload** dialog box
 * from the editor, using code completion when you type `<img src=` in an HTML file or `url(` in a CSS file
 
-*NOTE: not all browsers support accessing the web cam, so this feature will only work if your browser supports it.*
+*NOTE: not all browsers support accessing the webcam, so this feature will only work if your browser supports it.*
 
 ![Selfie](https://raw.githubusercontent.com/wiki/mozilla/thimble.webmaker.org/selfie.gif)
 
